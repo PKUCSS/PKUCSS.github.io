@@ -48,10 +48,9 @@ Zhihu(知乎): [Sam聊算法](https://www.zhihu.com/people/journey-17-51/columns
  
 [Google Scholar](https://scholar.google.com/citations?user=Jn6gAIAAAAAJ&hl=en) 
 
-- *Can Large Language Models Identify Meaningful Touchpoints in Conversion Attribution?*, 	†Jinqi Wu, †**Sishuo Chen**, Zhangming Chan, Yong Bai, Chao Yi, Han Zhu, Shuodian Yu, Lei Zhang, Sheng Chen, Chenghuan Hou, Jian Xu, Chaoyou Fu, CIKM 2026 Coming Soon (†Equal Contribution)
+- *Can Large Language Models Identify Meaningful Touchpoints in Conversion Attribution?*, 	†Jinqi Wu, †**Sishuo Chen**, Zhangming Chan, Yong Bai, Chao Yi, Han Zhu, Shuodian Yu, Lei Zhang, Sheng Chen, Chenghuan Hou, Jian Xu, Chaoyou Fu, CIKM 2026, [Paper](https://www.arxiv.org/abs/2608.28649) (†Equal Contribution)
 
-- *Native Multimodal Representation Learning for Click-Through Rate Prediction in E-Commerce Scenarios*, Chao Yi, Feifan Yang, Jiawei Feng, **Sishuo Chen**, Zhangming Chan, Xiang-Rong Sheng, Han Zhu, CIKM 2026 Coming Soon
-
+- *Native Multimodal Representation Learning for Click-Through Rate Prediction in E-Commerce Scenarios*, Chao Yi, Feifan Yang, Jiawei Feng, **Sishuo Chen**, Zhangming Chan, Xiang-Rong Sheng, Han Zhu, CIKM 2026, [Paper](https://arxiv.org/abs/2608.24091)
 
 - *MAC: A Conversion Rate Prediction Benchmark Featuring Labels Under Multiple Attribution Mechanisms*, †Jinqi Wu, †**Sishuo Chen**, Zhangming Chan, Yong Bai, Lei Zhang, Sheng Chen, Chenghuan Hou, Xiang-Rong Sheng, Han Zhu, Jian Xu, Bo Zheng, Chaoyou Fu, KDD 2026, [Paper](https://arxiv.org/abs/2603.02184) [Code](https://github.com/alimama-tech/PyMAL) [HuggingFace](https://huggingface.co/datasets/alimamaTech/MAC) (†Equal Contribution)
 
